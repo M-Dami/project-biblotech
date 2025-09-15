@@ -1,0 +1,16 @@
+{
+    "name": "equipo/bibliotech",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Equipo\\Bibliotech\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Damaris Vasquez",
+            "email": "vmarlendamaris@gmail.com"
+        }
+    ],
+    "require": {}
+}
